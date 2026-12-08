@@ -2,7 +2,7 @@
 
 This tool was created because I was sick of having to manually search through for all the people who have unreciprocated my follows, and it was killing my Instagram ratio. To many it may seem useless, but for a select few, an unsung hero.
 
-All it does is allow you to set up a Google Apps recurring script, which reads from Meta Accounts Center data that is hooked up to your Google Drive. From there, you can 
+All it does is allow you to set up a Google Apps recurring script, which reads from Meta Accounts Center data that is hooked up to your Google Drive. From there, you can receive emails and list out all of your unreciprocated follows in emails.
 
 ## Setup
 
@@ -44,10 +44,20 @@ These are instructions you should follow while on the browser now:
 - Select "Save script properties"
 - Go back to the editor now, select `init` from the top dropdown and click "Run". This will prompt you to accept a myriad of permissions, accept them.
 
-If all worked out, you should shortly receive an email! Furthermore, the initialization process set up a periodic timer, meaning Ratio will automatically message you, however quickly you set it up in Meta Accounts Center.
-
+If all worked out, you should shortly receive an email! Furthermore, the initialization process set up a periodic timer, meaning Ratio will automatically message you, however quickly you set it up in Meta Accounts Center. Another plus, this list is in order from oldest following to newest, meaning it'll list out the people who have unfollowed you the longest, first.
 
 ## For developers
 If you would like to fork this code to add stuff like capabilities, new features, or fix bugs, please do. I wrote this entire thing in like 3 hours with some help from Google and Gemini for questions I had, and this is far from being complete, in my opinion.
 
 ## Potential additional features
+
+### Automatic unfollowing
+The most glaring issue is that you have to manually unfollow everyone on the list who doesn't follow you. This is mainly due to Instagram's deprecation of certain API endpoints due to bots abusing the follow/unfollow feature. While there *are* many third-party sites that advertise unfollowing people en masse, they are largely violations of the terms of service, and so I can't advocate for or use them myself. But, if anyone wants to try, be my guest.
+
+The most feasible thing would probably be using some sort of keyboard macro, which "takes control" of the mouse and keyboard to simulate human movement, and manually unfollow people, something like Playwright. I also think this violates TOS though, and it is also seemingly less feasible (but certainly doable, I'm just too lazy).
+
+### Email formatting
+This one is pretty simple, just give a `printf`-style way to format the emails that Ratio sends you. It could be a simple format string given in the script properties. This honestly will be implemented very soon.
+
+### Account filtering
+If I could easily add a way to filter accounts, or types of accounts, flagged by the user, so that they don't show up in the list (e.g. celebs, athletes, brands, content creators), this would be great. I could do it via script properties, but the issue is no one has the time to manually write out all of the people they don't want to unfollow.
