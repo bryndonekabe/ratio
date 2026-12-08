@@ -25,12 +25,14 @@ Eventually, a new folder starting with "meta" will appear in your Drive, take no
 For this, you need `npm` installed.
 
 First, go to [Google Scripts](https://script.google.com/home/usersettangs) and flip Google Apps Script API to "On", then run this script:
-`
+
+```bash
 git clone https://github.com/bryndonekabe/ratio.git
 cd ratio
 npm install
 npm run setup
-`
+```
+
 It should prompt you to login to Clasp (same Google account), then it'll compile Ratio. After this, it'll open a new Google Scripts App in your browser, go to that tab.
 
 ### Configuration
