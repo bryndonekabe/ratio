@@ -9,7 +9,7 @@ All it does is allow you to set up a Google Apps recurring script, which reads f
 ### Meta Accounts Center
 First, you've gotta hook up your Instagram following data to your Google Drive. Without this, Ratio can't access your data.
 
-- Head to (Meta Accounts Center)[https://accountscenter.instagram.com] and log in if you aren't already.
+- Head to [Meta Accounts Center](https://accountscenter.instagram.com) and log in if you aren't already.
 - Go to the "Your information and permissions section"
 - Select "Export your information" -> "Export to an external service" -> Google Drive
 - Next, choose how often you want Instagram to export your data, I'd recommend either Daily or Weekly, but it's up to you. Keep in mind that if you export more than just follow/following data, exporting daily could be *very* expensive on your Drive space.
@@ -24,7 +24,7 @@ Eventually, a new folder starting with "meta" will appear in your Drive, take no
 ### Deploy locally
 For this, you need `npm` installed.
 
-First, go to (Google Scripts)[https://script.google.com/home/usersettings] and flip Google Apps Script API to "On", then run this script:
+First, go to [Google Scripts](https://script.google.com/home/usersettangs) and flip Google Apps Script API to "On", then run this script:
 `
 git clone https://github.com/bryndonekabe/ratio.git
 cd ratio
